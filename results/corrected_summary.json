@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "feature_classifier_test_accuracy": 0.9231,
+  "best_feature_fid_config": "Corrected_T50_E40",
+  "best_feature_fid": 113.51315547837743,
+  "fastest_config": "Corrected_T20_E40",
+  "fastest_seconds_per_image": 0.015927670562329393,
+  "limitations": [
+    "Corrected schedule comparison currently uses one random seed.",
+    "Feature FID/KID use a Fashion-MNIST classifier, not ImageNet Inception."
+  ]
+}

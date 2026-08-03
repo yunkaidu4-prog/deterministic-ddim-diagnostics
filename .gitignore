@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local data and generated artifacts
+res/
+output/
+outputs/
+results_*/
+*.pth
+*.pt
+*.ckpt
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Matplotlib cache
+.mplconfig/

@@ -1,0 +1,16 @@
+{
+  "scope": "route_a_three_seed_1024_confirmatory",
+  "total_seeds": 3,
+  "d0_worse_than_b100_seeds": 3,
+  "d1_worse_than_b20_seeds": 3,
+  "mean_fid_b100": 114.8343476694385,
+  "std_fid_b100": 10.036364471750801,
+  "mean_fid_d0": 182.27705238053855,
+  "std_fid_d0": 20.962895292883818,
+  "mean_relative_d0_degradation_pct": 58.548637703961845,
+  "mean_fid_b20": 132.22803790802723,
+  "std_fid_b20": 10.107456655952147,
+  "mean_fid_d1": 187.82772310281402,
+  "std_fid_d1": 19.598369611931158,
+  "mean_relative_d1_degradation_pct": 41.89761067273511
+}

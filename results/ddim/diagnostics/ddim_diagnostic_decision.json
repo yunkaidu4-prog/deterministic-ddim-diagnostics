@@ -1,0 +1,47 @@
+{
+  "scope": "seed42_n64_smoke_diagnostic",
+  "relative_tolerance": 0.15,
+  "fid": {
+    "B100": 139.19183111109047,
+    "B20": 151.94693054185768,
+    "D0": 235.05226361318506,
+    "D1": 238.75007261459467,
+    "D2": 139.19362147187326
+  },
+  "d0_over_b100_ratio": 1.688692947976145,
+  "d1_over_b20_ratio": 1.5712727579503478,
+  "d2_over_b100_ratio": 1.0000128625420652,
+  "eta_one_matches_ancestral_quality": true,
+  "decision": "deterministic_ddim_teacher_mismatch",
+  "run_formal_phase2": false,
+  "next_action": "DDIM eta=1 agrees with ancestral quality but eta=0 full chain fails; do not run formal deterministic Phase 2. Compare controlled eta values or report this epsilon-teacher limitation.",
+  "provenance": {
+    "generated_at_utc": "2026-08-01T18:37:59.172601+00:00",
+    "checkpoints": {
+      "seed42_T100": {
+        "path": "src/results_Corrected_Schedule/runs/Corrected_T100_E40/optimized_model_ema.pth",
+        "sha256": "e44c95215dd01642ec4153b0ee3e167af96486447fb6f273214e0282d3d48693"
+      },
+      "seed42_T20": {
+        "path": "src/results_Corrected_Schedule/runs/Corrected_T20_E40/optimized_model_ema.pth",
+        "sha256": "db18d486775c1ddac292e6dc47b85c26a5ac3ac07ba5642e6d7afc5111f28d9a"
+      }
+    },
+    "feature_model": {
+      "path": "src/results_Corrected_Schedule/fashion_feature_cnn.pth",
+      "sha256": "f1a31da13221d1317d69a4dbf3a9f76a773f7a16deade4d9dfbe5ae077090553"
+    },
+    "source_files": {
+      "src/diffusion_schedule.py": "02589ca7b3f74628e1ad6eba9d4ead332c09314a3bbab967ceb9f29e4be81c36",
+      "src/fast_sampling.py": "aa7897a319053bba7a1ea61441f358670b45f27c42544753ef6e9f04f2cf1e65",
+      "src/step_schedulers.py": "b186032d8ee67fa398a4f5a37e979042798bf65e59479109c3941e20ce91411f",
+      "src/week2_experiment_suite.py": "b93b887771590dc573fe991b8301bef5d45f47e057bd663863748e6da616bbb3"
+    },
+    "sampler_source_sha256": "2cc6381bb368c9693cff394055463ac54f7691f9a256194a9592bbcb547ac3d7",
+    "sample_seed": 20260801,
+    "n_generated": 64,
+    "train_seeds": [
+      42
+    ]
+  }
+}

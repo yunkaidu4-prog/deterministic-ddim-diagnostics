@@ -1,0 +1,11 @@
+{
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "recommended_timesteps_by_mean_fid": 50,
+  "mean_feature_fid": 116.66194064898455,
+  "std_feature_fid": 8.462462177882815,
+  "runs_per_configuration": 3
+}

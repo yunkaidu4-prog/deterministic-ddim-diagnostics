@@ -1,0 +1,22 @@
+{
+  "practical_threshold_pct": 5.0,
+  "h1": {
+    "supported": false,
+    "ea_non_worse_seeds": 2,
+    "total_seeds": 3,
+    "mean_fid_lambda": 259.6357348156109,
+    "mean_fid_ea": 259.3444767443328,
+    "mean_relative_fid_gain_pct": 0.11217950082446873,
+    "kid_non_conflicting": true,
+    "latency_within_five_pct": true,
+    "nfe_equal": true
+  },
+  "h2": {
+    "supported_by_lambda_majority": false,
+    "supported_by_ea_majority": false,
+    "lambda_better_than_b20_seeds": 0,
+    "ea_better_than_b20_seeds": 0,
+    "total_seeds": 3,
+    "mean_fid_b20": 161.02928222024727
+  }
+}
